@@ -1,0 +1,13 @@
+Candidate_ID,Name,Email,Phone,Skill,Education,Experience_Years,City
+101,Amit Sharma,amit.sharma@email.com,9876543210.0,Python,B.Tech,2,Mumbai
+102,Neha Verma,neha.verma@email.com,9876543211.0,Data Analysis,MBA,3,Delhi
+103,Rahul Singh,rahul.singh@email.com,9876543212.0,Python,B.Tech,2,Bangalore
+104,Priya Patel,priya.patel@email.com,9876543213.0,SQL,BCA,1,Ahmedabad
+105,Karan Mehta,karan.mehta@email.com,9876543214.0,Machine Learning,M.Tech,4,Pune
+106,Anjali Gupta,anjali.gupta@email.com,9876543215.0,Python,B.Tech,2,Mumbai
+107,Rahul Singh,rahul.singh@email.com,9876543212.0,Python,B.Tech,2,Bangalore
+108,Simran Kaur,,9876543216.0,Data Analysis,MBA,3,Chandigarh
+109,Rohit Jain,rohit.jain@email.com,,SQL,BCA,1,Jaipur
+110,Aisha Khan,aisha.khan@email.com,9876543217.0,Unknown,B.Tech,2,Hyderabad
+111,Vikram Das,vikram.das@email.com,9876543218.0,Python,,3,Kolkata
+112,Sneha Nair,sneha.nair@email.com,9876543219.0,Data Science,M.Sc,4,Kochi

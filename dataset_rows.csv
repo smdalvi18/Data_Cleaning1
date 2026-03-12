@@ -1,0 +1,106 @@
+Employee_ID,Name,Email,Phone,Skill,Education,Experience_Years,City
+1001,Kavita Iyer,kavita.iyer12@email.com,9886929434,,M.Tech,2,Jaipur
+1002,Vikram Das,vikram.das11@email.com,9820204747,Excel,MBA,5,Chandigarh
+1003,Meera Joshi,meera.joshi18@email.com,,Power BI,B.Sc,2,Jaipur
+1004,Anjali Gupta,anjali.gupta14@email.com,9892581972,SQL,M.Sc,2,Delhi
+1005,Arjun Rao,arjun.rao49@email.com,9822025583,SQL,BCA,4,Delhi
+1006,Sanjay Kumar,sanjay.kumar44@email.com,9863831567,,M.Tech,4,Mumbai
+1007,Tanvi Kulkarni,tanvi.kulkarni33@email.com,9897327486,Machine Learning,B.Tech,5,Chandigarh
+1008,Sneha Nair,sneha.nair29@email.com,9875051210,,M.Sc,1,Chandigarh
+1009,Nikhil Agarwal,nikhil.agarwal40@email.com,9892701308,Machine Learning,BCA,2,Hyderabad
+1010,Anjali Gupta,anjali.gupta9@email.com,9841111372,Data Analysis,MBA,2,Bangalore
+1011,Anjali Gupta,anjali.gupta17@email.com,9866521006,SQL,MBA,6,Hyderabad
+1012,Sneha Nair,sneha.nair35@email.com,9886489630,Power BI,B.Sc,3,Jaipur
+1013,Manish Yadav,manish.yadav37@email.com,9874518031,Data Analysis,,2,Delhi
+1014,Pooja Shah,pooja.shah37@email.com,9837965275,Python,MBA,6,Hyderabad
+1015,Kavita Iyer,kavita.iyer35@email.com,9861342521,Machine Learning,M.Tech,3,Ahmedabad
+1016,Nikhil Agarwal,nikhil.agarwal41@email.com,9834278792,Data Analysis,M.Sc,8,Jaipur
+1017,Aisha Khan,aisha.khan38@email.com,9888475231,Machine Learning,B.Tech,0,Bangalore
+1018,Sneha Nair,sneha.nair32@email.com,9820194794,Excel,B.Tech,8,Delhi
+1019,Tanvi Kulkarni,,9898304333,SQL,MBA,5,Chandigarh
+1020,Vikram Das,vikram.das34@email.com,9811699396,SQL,,4,Chandigarh
+1021,Karan Mehta,karan.mehta25@email.com,9874734776,Data Analysis,BCA,2,Hyderabad
+1022,Tanvi Kulkarni,tanvi.kulkarni30@email.com,9876423206,Python,BCA,5,Jaipur
+1023,Amit Sharma,amit.sharma9@email.com,9877661242,Excel,B.Sc,0,Bangalore
+1024,Aditya Desai,aditya.desai20@email.com,9814621382,Excel,,1,Delhi
+1025,Amit Sharma,amit.sharma10@email.com,9854595541,,BCA,5,Hyderabad
+1026,Aditya Desai,aditya.desai25@email.com,9841678491,Python,M.Tech,8,Bangalore
+1027,Neha Verma,neha.verma20@email.com,9866287992,Python,B.Sc,4,Pune
+1028,Pooja Shah,pooja.shah16@email.com,9878532850,,M.Tech,6,Ahmedabad
+1029,Anjali Gupta,anjali.gupta2@email.com,,SQL,MBA,1,Chandigarh
+1030,Anjali Gupta,anjali.gupta12@email.com,9839121502,,B.Sc,6,Mumbai
+1031,Rohit Jain,rohit.jain22@email.com,9880267001,Machine Learning,BCA,5,Mumbai
+1032,Rohit Jain,,9825624588,Data Analysis,M.Tech,3,Hyderabad
+1033,Kavita Iyer,,9865353739,Excel,MBA,1,Chandigarh
+1034,Manish Yadav,,9872787464,Power BI,,7,Hyderabad
+1035,Ritu Kapoor,ritu.kapoor44@email.com,9842108955,SQL,,2,Bangalore
+1036,Pooja Shah,pooja.shah18@email.com,9837551131,,MBA,0,Mumbai
+1037,Rohit Jain,rohit.jain3@email.com,9826348616,Machine Learning,M.Sc,6,Chandigarh
+1038,Manish Yadav,manish.yadav41@email.com,9813581642,,M.Sc,5,Mumbai
+1039,Anjali Gupta,anjali.gupta7@email.com,9866479181,Power BI,M.Tech,8,Delhi
+1040,Aisha Khan,aisha.khan26@email.com,,,,6,Delhi
+1041,Anjali Gupta,anjali.gupta24@email.com,9896328591,Python,M.Tech,2,Mumbai
+1042,Aditya Desai,aditya.desai9@email.com,9885725801,Python,M.Tech,1,Hyderabad
+1043,Neha Verma,neha.verma22@email.com,9814345300,Python,,2,Chandigarh
+1044,Rahul Singh,rahul.singh18@email.com,9868269192,,M.Sc,4,Chandigarh
+1045,Rahul Singh,rahul.singh43@email.com,9877955216,SQL,BCA,4,Hyderabad
+1046,Rohit Jain,rohit.jain7@email.com,9892294195,SQL,BCA,0,Pune
+1047,Amit Sharma,amit.sharma38@email.com,9840060605,Excel,MBA,3,Hyderabad
+1048,Karan Mehta,karan.mehta44@email.com,9884231872,Python,B.Tech,4,Pune
+1049,Rohit Jain,,9832511341,,,4,Mumbai
+1050,Nikhil Agarwal,nikhil.agarwal44@email.com,9875576262,Excel,M.Tech,4,Delhi
+1051,Pooja Shah,pooja.shah1@email.com,9865003193,SQL,BCA,0,Bangalore
+1052,Kavita Iyer,kavita.iyer34@email.com,9888258077,Excel,M.Sc,3,Hyderabad
+1053,Kavita Iyer,kavita.iyer45@email.com,9880123469,SQL,BCA,4,Mumbai
+1054,Meera Joshi,meera.joshi44@email.com,9891227001,Python,B.Tech,2,Jaipur
+1055,Neha Verma,neha.verma44@email.com,9815688202,Excel,,4,Pune
+1056,Pooja Shah,pooja.shah26@email.com,9849569240,Data Analysis,BCA,2,Chandigarh
+1057,Arjun Rao,arjun.rao31@email.com,9878075650,Excel,M.Tech,0,Mumbai
+1058,Sneha Nair,sneha.nair43@email.com,9834762744,SQL,M.Tech,6,Pune
+1059,Tanvi Kulkarni,tanvi.kulkarni7@email.com,9895203603,Data Analysis,,4,Jaipur
+1060,Aisha Khan,aisha.khan27@email.com,9821147338,Python,B.Tech,5,Jaipur
+1061,Kavita Iyer,kavita.iyer38@email.com,9824203017,Machine Learning,B.Sc,5,Bangalore
+1062,Manish Yadav,manish.yadav30@email.com,9852087068,Excel,B.Sc,8,Ahmedabad
+1063,Tanvi Kulkarni,tanvi.kulkarni33@email.com,,Excel,B.Tech,2,Jaipur
+1064,Meera Joshi,meera.joshi14@email.com,9841374510,,,0,Mumbai
+1065,Amit Sharma,,9834821508,Machine Learning,MBA,4,Delhi
+1066,Rohit Jain,rohit.jain43@email.com,9887885916,Python,B.Sc,8,Chandigarh
+1067,Sneha Nair,sneha.nair38@email.com,9829056767,Machine Learning,BCA,4,Chandigarh
+1068,Amit Sharma,amit.sharma24@email.com,9861771566,Python,MBA,3,Mumbai
+1069,Anjali Gupta,anjali.gupta29@email.com,9854948782,Data Analysis,M.Tech,7,Ahmedabad
+1070,Manish Yadav,manish.yadav35@email.com,9828221032,SQL,M.Tech,4,Jaipur
+1071,Neha Verma,neha.verma49@email.com,9811284824,Machine Learning,M.Sc,8,Ahmedabad
+1072,Anjali Gupta,anjali.gupta25@email.com,,Python,M.Tech,1,Delhi
+1073,Priya Patel,priya.patel39@email.com,,Data Analysis,M.Tech,5,Mumbai
+1074,Priya Patel,priya.patel37@email.com,9827218142,Power BI,M.Sc,0,Delhi
+1075,Arjun Rao,arjun.rao44@email.com,9881425032,Power BI,B.Tech,3,Delhi
+1076,Manish Yadav,manish.yadav20@email.com,9848770526,Machine Learning,B.Sc,7,Pune
+1077,Vikram Das,vikram.das42@email.com,,Python,,5,Ahmedabad
+1078,Meera Joshi,meera.joshi8@email.com,9847568084,Python,MBA,7,Chandigarh
+1079,Ritu Kapoor,ritu.kapoor17@email.com,9815687282,Data Analysis,M.Tech,0,Mumbai
+1080,Rohit Jain,,9815476977,Python,B.Tech,4,Ahmedabad
+1081,Aisha Khan,aisha.khan38@email.com,9877270662,Power BI,B.Tech,1,Chandigarh
+1082,Neha Verma,neha.verma36@email.com,9895194381,Excel,M.Tech,3,Hyderabad
+1083,Kavita Iyer,kavita.iyer34@email.com,9865826318,Power BI,BCA,1,Pune
+1084,Karan Mehta,karan.mehta31@email.com,9829435863,SQL,BCA,7,Bangalore
+1085,Rohit Jain,rohit.jain45@email.com,9835886712,Data Analysis,B.Sc,2,Delhi
+1086,Anjali Gupta,anjali.gupta40@email.com,9879839888,Excel,M.Sc,8,Jaipur
+1087,Sanjay Kumar,sanjay.kumar15@email.com,9866709889,Power BI,M.Sc,1,Chandigarh
+1088,Meera Joshi,meera.joshi10@email.com,9873686927,Data Analysis,BCA,2,Bangalore
+1089,Arjun Rao,arjun.rao12@email.com,9828103763,Excel,M.Tech,5,Pune
+1090,Vikram Das,vikram.das16@email.com,9836457291,Data Analysis,,8,Bangalore
+1091,Ritu Kapoor,ritu.kapoor49@email.com,9863182311,,,6,Bangalore
+1092,Aisha Khan,aisha.khan10@email.com,9884328986,Data Analysis,M.Tech,3,Delhi
+1093,Nikhil Agarwal,,9856331875,Power BI,M.Sc,8,Pune
+1094,Priya Patel,priya.patel28@email.com,9888244574,Excel,M.Sc,8,Hyderabad
+1095,Amit Sharma,amit.sharma19@email.com,9822857093,Power BI,BCA,0,Hyderabad
+1096,Neha Verma,neha.verma19@email.com,9898302891,Machine Learning,,3,Jaipur
+1097,Amit Sharma,amit.sharma14@email.com,9867459613,,M.Tech,3,Delhi
+1098,Manish Yadav,manish.yadav15@email.com,9841092577,Machine Learning,B.Sc,4,Pune
+1099,Sneha Nair,sneha.nair33@email.com,9896020294,Python,MBA,0,Hyderabad
+1100,Anjali Gupta,anjali.gupta26@email.com,9895676632,Machine Learning,BCA,4,Jaipur
+1083,Kavita Iyer,kavita.iyer34@email.com,9865826318,Power BI,BCA,1,Pune
+1086,Anjali Gupta,anjali.gupta40@email.com,9879839888,Excel,M.Sc,8,Jaipur
+1073,Priya Patel,priya.patel39@email.com,,Data Analysis,M.Tech,5,Mumbai
+1071,Neha Verma,neha.verma49@email.com,9811284824,Machine Learning,M.Sc,8,Ahmedabad
+1067,Sneha Nair,sneha.nair38@email.com,9829056767,Machine Learning,BCA,4,Chandigarh
